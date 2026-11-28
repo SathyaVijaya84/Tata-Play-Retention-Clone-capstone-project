@@ -1,0 +1,29 @@
+# secrets - never commit API keys
+.env
+*.env
+
+# virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# model caches / editor folders / OS files
+.cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# local logs (all numbers are in README.md)
+*.log
+
+# charts are optional and must not be committed
+*.png
+*.jpg
+*.svg
+*.pdf
